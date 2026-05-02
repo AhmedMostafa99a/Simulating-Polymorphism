@@ -32,7 +32,7 @@ void PrintInfo(Shape *shape)
 }
 
 // ==========================================
-// Circle Implementation
+// Circle 
 // ==========================================
 struct Circle
 {
@@ -62,7 +62,7 @@ void CircleInitialize(Circle *c, double r)
 }
 
 // ==========================================
-// Rectangle Implementation
+// Rectangle 
 // ==========================================
 struct Rectangle
 {
